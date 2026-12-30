@@ -28,6 +28,14 @@ Many Space Invaders projects recreate the *appearance* of the original game usin
 
 The code is divided into Python modules covering the game objects, interrupts, enemies, player combat, shields, sound and display. **You do not need a ROM image or MAME to run it.**
 
+## Illustrated technical deep dive
+
+**[Open the illustrated Space Invaders technical guide (HTML)](docs/SPACE_INVADERS_TECHNICAL.html)** — a self-contained, offline-readable walkthrough with original-ROM bitmap diagrams, movement-rate charts and a reproduction of the famous dotted "Rainbow" graphics bug.
+
+For readers who prefer GitHub's native document view, see **[the Markdown version](docs/SPACE_INVADERS_TECHNICAL.md)**. Its source diagrams are included in [`docs/figures/`](docs/figures/) and can be rebuilt using `python docs/tools/build_technical_figures.py`.
+
+The guide explains *why the invaders accelerate*, the 55-slot cursor, the two 8080 interrupt phases, sprite overwrite versus OR drawing, collisions, explosion timers, the marching sound's separate tempo table and the **v1.0.1 invasion-ending correction**. It cross-references the original 8080 ROM addresses to this release's readable Python functions. No ROM is needed to read or regenerate the figures.
+
 ## Quick start (Windows)
 
 **Requirements:** Python 3.12 or newer and `pygame-ce` 2.5.8 or newer (below 3.0).
@@ -209,6 +217,9 @@ These are meaningful targeted validations, **not a claim that every single game 
 | `native_avi.py`, `screen_capture.py` | Optional capture tools |
 | `artwork/` | Cabinet bezel and lunar background images |
 | `docs/verification/` | Optional read-only MAME Lua tracer and Python CRC comparison tool |
+| `docs/SPACE_INVADERS_TECHNICAL.html` | Self-contained illustrated technical deep dive; opens in a browser |
+| `docs/SPACE_INVADERS_TECHNICAL.md` | GitHub-readable technical guide with original-code cross-references |
+| `docs/figures/`, `docs/tools/` | Five SVG diagrams and their reproducible standard-library generator |
 
 For simplicity, **the finished distribution excludes the large development test suite, diagnostic CSV files and experimental stage folders**. They were kept separately during preservation and verification work.
 

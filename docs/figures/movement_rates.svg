@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="400" viewBox="0 0 900 400" role="img">
+<rect width="900" height="400" fill="#0a111b"/>
+<text x="25" y="40" font-family="Segoe UI,Arial,sans-serif" font-size="25" font-weight="bold" text-anchor="start" fill="#e9f3ff">The acceleration emerges from the cursor length</text>
+<text x="25" y="70" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#a7bed4">Approximate full-rack moves per second at 60 updates/second (not a programmable speed formula).</text>
+<text x="34" y="127" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="normal" text-anchor="start" fill="#e9f3ff">55 alive</text>
+<rect x="170" y="103" width="590" height="32" rx="5" fill="#172739"/>
+<rect x="170" y="103" width="11" height="32" rx="5" fill="#67d4ff"/>
+<text x="782" y="126" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="normal" text-anchor="start" fill="#e9f3ff">1.09 steps/s</text>
+<text x="34" y="175" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="normal" text-anchor="start" fill="#e9f3ff">40 alive</text>
+<rect x="170" y="151" width="590" height="32" rx="5" fill="#172739"/>
+<rect x="170" y="151" width="15" height="32" rx="5" fill="#67d4ff"/>
+<text x="782" y="174" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="normal" text-anchor="start" fill="#e9f3ff">1.50 steps/s</text>
+<text x="34" y="223" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="normal" text-anchor="start" fill="#e9f3ff">20 alive</text>
+<rect x="170" y="199" width="590" height="32" rx="5" fill="#172739"/>
+<rect x="170" y="199" width="30" height="32" rx="5" fill="#67d4ff"/>
+<text x="782" y="222" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="normal" text-anchor="start" fill="#e9f3ff">3.00 steps/s</text>
+<text x="34" y="271" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="normal" text-anchor="start" fill="#e9f3ff">10 alive</text>
+<rect x="170" y="247" width="590" height="32" rx="5" fill="#172739"/>
+<rect x="170" y="247" width="59" height="32" rx="5" fill="#67d4ff"/>
+<text x="782" y="270" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="normal" text-anchor="start" fill="#e9f3ff">6.00 steps/s</text>
+<text x="34" y="319" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="normal" text-anchor="start" fill="#e9f3ff"> 5 alive</text>
+<rect x="170" y="295" width="590" height="32" rx="5" fill="#172739"/>
+<rect x="170" y="295" width="118" height="32" rx="5" fill="#67d4ff"/>
+<text x="782" y="318" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="normal" text-anchor="start" fill="#e9f3ff">12.00 steps/s</text>
+<text x="34" y="367" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="normal" text-anchor="start" fill="#e9f3ff"> 1 alive</text>
+<rect x="170" y="343" width="590" height="32" rx="5" fill="#172739"/>
+<rect x="170" y="343" width="590" height="32" rx="5" fill="#f1c46e"/>
+<text x="782" y="366" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="normal" text-anchor="start" fill="#f1c46e">60.00 steps/s</text>
+<text x="25" y="393" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="normal" text-anchor="start" fill="#62dfab">At one alien, its horizontal displacement is also asymmetric: +3 pixels right, −2 left.</text>
+</svg>
