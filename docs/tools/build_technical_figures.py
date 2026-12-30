@@ -68,6 +68,7 @@ text(p,25,393,'At one alien, its horizontal displacement is also asymmetric: +3 
 end(p,OUT/'movement_rates.svg')
 
 # 3. Actual ROM graphics, each 16 columns x 8 bits.
+# Rack.portrait_luma maps bit 7 to the top of each column and bit 0 to the bottom.
 p=svg_begin(1050,430)
 text(p,26,39,'Original ROM bitmaps — each invader is 16 × 8 pixels',25,weight='bold')
 text(p,26,66,'Source: alien_data.py = ROM $1C00–$1C5F. White squares are 1-bits; nothing is antialiased.',15,MUTED)
@@ -83,14 +84,14 @@ for t,(label,idxa,idxb) in enumerate(styles):
         rect(p,xx-3,yy-3,150,78,PANEL,4)
         for x,byt in enumerate(sprite):
             for y in range(8):
-                if byt & (1<<y): rect(p,xx+x*9,yy+y*9,8,8,INK,0)
+                if byt & (0x80 >> y): rect(p,xx+x*9,yy+y*9,8,8,INK,0)
     text(p,x0+10,248,'16 bytes per frame',14,MUTED)
 text(p,26,302,'Alien explosion — ROM $1CC0, written by DrawSprite ($15D3)',18,GOLD,weight='bold')
 sprite=ALIEN_EXPLOSION
 rect(p,27,323,300,90,PANEL,4)
 for x,byt in enumerate(sprite):
     for y in range(8):
-        if byt & (1<<y):rect(p,38+x*15,334+y*9,13,8,GOLD,0)
+        if byt & (0x80 >> y):rect(p,38+x*15,334+y*9,13,8,GOLD,0)
 text(p,355,349,'Explosion overwrites old alien bits,',17,INK)
 text(p,355,374,'rather than ORing on top of its sprite.',17,INK)
 end(p,OUT/'rom_sprite_atlas.svg')
