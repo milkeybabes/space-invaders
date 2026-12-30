@@ -30,7 +30,7 @@ The code is divided into Python modules covering the game objects, interrupts, e
 
 ## Illustrated technical deep dive
 
-**[Open the illustrated Space Invaders technical guide (HTML)](docs/SPACE_INVADERS_TECHNICAL.html)** — a self-contained, offline-readable walkthrough with original-ROM bitmap diagrams, movement-rate charts and a reproduction of the famous dotted "Rainbow" graphics bug.
+**[Open the illustrated Space Invaders technical guide (HTML)](https://milkeybabes.github.io/space-invaders/SPACE_INVADERS_TECHNICAL.html)** — a self-contained, offline-readable walkthrough with original-ROM bitmap diagrams, movement-rate charts and a reproduction of the famous dotted "Rainbow" graphics bug.
 
 For readers who prefer GitHub's native document view, see **[the Markdown version](docs/SPACE_INVADERS_TECHNICAL.md)**. Its source diagrams are included in [`docs/figures/`](docs/figures/) and can be rebuilt using `python docs/tools/build_technical_figures.py`.
 
